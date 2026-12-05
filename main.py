@@ -4,8 +4,8 @@
 from pathlib import Path
 
 ENTRY = (
-    "1 star. They work from home on MY lap, mash keys on my naps, "
-    "and Zoom with no treats."
+    "1/5. WFH setup stole my lap, the keyboard hates naps, "
+    "and meetings never bring treats."
 )
 
 
